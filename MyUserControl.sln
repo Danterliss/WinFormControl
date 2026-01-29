@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34202.233
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyUserControl", "HostingWpfUserControlInWf\MyUserControl.csproj", "{F41763BA-5BBE-43F1-98C2-D6E2BFE943DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyViewport3D", "WpfUserControlHost\MyViewport3D.csproj", "{53A00E02-AFC7-4F44-BF10-E9623B060966}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F41763BA-5BBE-43F1-98C2-D6E2BFE943DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F41763BA-5BBE-43F1-98C2-D6E2BFE943DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F41763BA-5BBE-43F1-98C2-D6E2BFE943DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F41763BA-5BBE-43F1-98C2-D6E2BFE943DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{53A00E02-AFC7-4F44-BF10-E9623B060966}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53A00E02-AFC7-4F44-BF10-E9623B060966}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53A00E02-AFC7-4F44-BF10-E9623B060966}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53A00E02-AFC7-4F44-BF10-E9623B060966}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {45DC4163-13E3-43D6-A32F-67400640DE3E}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,12 @@
+﻿<UserControl x:Class="HostingWpfUserControlInWf.MyUserControl"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    >
+
+    <Grid>
+        <Viewport3D Name="HostingWpfUserControlInWf"  >
+
+        </Viewport3D>
+    </Grid>
+
+</UserControl>
